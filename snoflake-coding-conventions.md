@@ -64,17 +64,19 @@ void SomeFunction()
 }
 ```
 
-* Naming Convention
-	- Directories will be named using `snake_case`: `resources/models`, `resources/fonts`
-	- Files will be named using `snake_case`: `main_title.png`, `cubicmap.png`, `sound.wav`
+---
+
+## File Naming Convention
+- Directories will be named using `snake_case`: `resources/models`, `resources/fonts`
+- Files will be named using `snake_case`: `main_title.png`, `cubicmap.png`, `sound.wav`
 
 _NOTE: Avoid any space or special character in the files/dir naming!_ 
 
-## Games/Examples Directories Organization Conventions
+## Asset Directories Organization Conventions
   
- - Data files should be organized by context and usage in the game, think about the loading requirements for data and put all the resources that need to be loaded at the same time together.
- - Use descriptive names for the files, it would be perfect if just reading the name of the file, it was possible to know what is that file and where fits in the game.
- - Here it is an example, note that some resources require to be loaded all at once while other require to be loaded only at initialization (gui, font).
+- Data files should be organized by context and usage in the game, think about the loading requirements for data and put all the resources that need to be loaded at the same time together.
+- Use descriptive names for the files, it would be perfect if just reading the name of the file, it was possible to know what is that file and where fits in the game.
+- Here it is an example, note that some resources require to be loaded all at once while other require to be loaded only at initialization (gui, font).
   
 ```
 resources/audio/fx/long_jump.wav
