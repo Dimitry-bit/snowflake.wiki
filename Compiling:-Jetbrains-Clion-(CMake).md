@@ -5,4 +5,4 @@
 git clone https://github.com/Dimitry-bit/Captain-Claw-Remake.git
 ```
 3. Open Project in CLion.
-4. Right click on '/CMakeList.txt' and choose "Reload CMake Project".
+4. Right click on `/CMakeList.txt` and choose "Reload CMake Project".
