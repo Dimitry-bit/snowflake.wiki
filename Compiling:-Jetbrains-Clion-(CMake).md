@@ -1,6 +1,6 @@
 1. Enable sequential reloading.
     - `Advanced Settings > CMake > Reload CMake profile sequentially`
-2. Clone project
+2. Clone project.
 ```commandline
 git clone https://github.com/Dimitry-bit/Captain-Claw-Remake.git
 ```.
